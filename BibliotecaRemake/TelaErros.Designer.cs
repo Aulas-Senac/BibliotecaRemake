@@ -1,6 +1,6 @@
 ﻿namespace BibliotecaRemake
 {
-    partial class Erros
+    partial class TelaErros
     {
         /// <summary> 
         /// Variável de designer necessária.
@@ -28,28 +28,28 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.panel1 = new System.Windows.Forms.Panel();
+            this.pnlConteudo = new System.Windows.Forms.Panel();
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
-            this.materialLabel1 = new MaterialSkin.Controls.MaterialLabel();
+            this.txtTexto = new MaterialSkin.Controls.MaterialLabel();
             this.btnVoltar = new Siticone.Desktop.UI.WinForms.SiticoneButton();
-            this.panel1.SuspendLayout();
+            this.pnlConteudo.SuspendLayout();
             this.tableLayoutPanel1.SuspendLayout();
             this.SuspendLayout();
             // 
-            // panel1
+            // pnlConteudo
             // 
-            this.panel1.Controls.Add(this.tableLayoutPanel1);
-            this.panel1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel1.Location = new System.Drawing.Point(0, 0);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(713, 502);
-            this.panel1.TabIndex = 0;
+            this.pnlConteudo.Controls.Add(this.tableLayoutPanel1);
+            this.pnlConteudo.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlConteudo.Location = new System.Drawing.Point(0, 0);
+            this.pnlConteudo.Name = "pnlConteudo";
+            this.pnlConteudo.Size = new System.Drawing.Size(713, 502);
+            this.pnlConteudo.TabIndex = 0;
             // 
             // tableLayoutPanel1
             // 
             this.tableLayoutPanel1.ColumnCount = 1;
             this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tableLayoutPanel1.Controls.Add(this.materialLabel1, 0, 0);
+            this.tableLayoutPanel1.Controls.Add(this.txtTexto, 0, 0);
             this.tableLayoutPanel1.Controls.Add(this.btnVoltar, 0, 1);
             this.tableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableLayoutPanel1.Location = new System.Drawing.Point(0, 0);
@@ -60,21 +60,21 @@
             this.tableLayoutPanel1.Size = new System.Drawing.Size(713, 502);
             this.tableLayoutPanel1.TabIndex = 0;
             // 
-            // materialLabel1
+            // txtTexto
             // 
-            this.materialLabel1.AutoSize = true;
-            this.materialLabel1.BackColor = System.Drawing.SystemColors.WindowFrame;
-            this.materialLabel1.Depth = 0;
-            this.materialLabel1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.materialLabel1.Font = new System.Drawing.Font("Roboto", 11F);
-            this.materialLabel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.materialLabel1.Location = new System.Drawing.Point(3, 0);
-            this.materialLabel1.MouseState = MaterialSkin.MouseState.HOVER;
-            this.materialLabel1.Name = "materialLabel1";
-            this.materialLabel1.Size = new System.Drawing.Size(707, 251);
-            this.materialLabel1.TabIndex = 0;
-            this.materialLabel1.Text = "materialLabel1";
-            this.materialLabel1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.txtTexto.AutoSize = true;
+            this.txtTexto.BackColor = System.Drawing.SystemColors.WindowFrame;
+            this.txtTexto.Depth = 0;
+            this.txtTexto.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.txtTexto.Font = new System.Drawing.Font("Roboto", 11F);
+            this.txtTexto.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.txtTexto.Location = new System.Drawing.Point(3, 0);
+            this.txtTexto.MouseState = MaterialSkin.MouseState.HOVER;
+            this.txtTexto.Name = "txtTexto";
+            this.txtTexto.Size = new System.Drawing.Size(707, 251);
+            this.txtTexto.TabIndex = 0;
+            this.txtTexto.Text = "materialLabel1";
+            this.txtTexto.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // btnVoltar
             // 
@@ -92,14 +92,14 @@
             this.btnVoltar.Text = "Voltar";
             this.btnVoltar.Click += new System.EventHandler(this.btnVoltar_Click);
             // 
-            // Erros
+            // TelaErros
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Controls.Add(this.panel1);
-            this.Name = "Erros";
+            this.Controls.Add(this.pnlConteudo);
+            this.Name = "TelaErros";
             this.Size = new System.Drawing.Size(713, 502);
-            this.panel1.ResumeLayout(false);
+            this.pnlConteudo.ResumeLayout(false);
             this.tableLayoutPanel1.ResumeLayout(false);
             this.tableLayoutPanel1.PerformLayout();
             this.ResumeLayout(false);
@@ -108,9 +108,9 @@
 
         #endregion
 
-        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Panel pnlConteudo;
         private System.Windows.Forms.TableLayoutPanel tableLayoutPanel1;
-        private MaterialSkin.Controls.MaterialLabel materialLabel1;
+        private MaterialSkin.Controls.MaterialLabel txtTexto;
         private Siticone.Desktop.UI.WinForms.SiticoneButton btnVoltar;
     }
 }

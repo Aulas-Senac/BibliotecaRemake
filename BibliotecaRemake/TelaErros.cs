@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace BibliotecaRemake
 {
-    public partial class Erros : UserControl
+    public partial class TelaErros : UserControl
     {
-        public Erros()
+        public TelaErros()
         {
             InitializeComponent();
         }

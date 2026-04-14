@@ -1,6 +1,6 @@
 ﻿namespace BibliotecaRemake
 {
-    partial class Form1
+    partial class TelaPrincipal
     {
         /// <summary>
         /// Variável de designer necessária.
@@ -30,8 +30,8 @@
         {
             this.tbControl = new MaterialSkin.Controls.MaterialTabControl();
             this.tbpPrincipal = new System.Windows.Forms.TabPage();
-            this.tbpErro = new System.Windows.Forms.TabPage();
             this.btnErro = new System.Windows.Forms.Button();
+            this.tbpErro = new System.Windows.Forms.TabPage();
             this.tbControl.SuspendLayout();
             this.tbpPrincipal.SuspendLayout();
             this.SuspendLayout();
@@ -60,16 +60,6 @@
             this.tbpPrincipal.Text = "Tela Principal";
             this.tbpPrincipal.UseVisualStyleBackColor = true;
             // 
-            // tbpErro
-            // 
-            this.tbpErro.Location = new System.Drawing.Point(4, 22);
-            this.tbpErro.Name = "tbpErro";
-            this.tbpErro.Padding = new System.Windows.Forms.Padding(3);
-            this.tbpErro.Size = new System.Drawing.Size(792, 424);
-            this.tbpErro.TabIndex = 1;
-            this.tbpErro.Text = "Erro";
-            this.tbpErro.UseVisualStyleBackColor = true;
-            // 
             // btnErro
             // 
             this.btnErro.BackColor = System.Drawing.SystemColors.MenuHighlight;
@@ -84,14 +74,24 @@
             this.btnErro.UseVisualStyleBackColor = false;
             this.btnErro.Click += new System.EventHandler(this.btnErro_Click);
             // 
-            // Form1
+            // tbpErro
+            // 
+            this.tbpErro.Location = new System.Drawing.Point(4, 22);
+            this.tbpErro.Name = "tbpErro";
+            this.tbpErro.Padding = new System.Windows.Forms.Padding(3);
+            this.tbpErro.Size = new System.Drawing.Size(792, 424);
+            this.tbpErro.TabIndex = 1;
+            this.tbpErro.Text = "Tela Erro";
+            this.tbpErro.UseVisualStyleBackColor = true;
+            // 
+            // TelaPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.tbControl);
-            this.Name = "Form1";
-            this.Text = "Form1";
+            this.Name = "TelaPrincipal";
+            this.Text = "Tela Principal";
             this.tbControl.ResumeLayout(false);
             this.tbpPrincipal.ResumeLayout(false);
             this.ResumeLayout(false);
